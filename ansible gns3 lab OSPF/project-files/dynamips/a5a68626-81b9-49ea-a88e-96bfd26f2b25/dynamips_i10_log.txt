@@ -1,0 +1,58 @@
+Dec 19 06:02:00.031 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 19 06:02:00.031 HYPERVISOR: Started on IP = localhost, TCP port = 53583.
+Dec 19 06:02:00.528 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 19 06:02:00.529 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips 
+Dec 19 06:02:00.529 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips
+Dec 19 06:02:00.530 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\065732c8-7c9b-48bc-869a-ab643f8dc5e8 
+Dec 19 06:02:00.530 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\065732c8-7c9b-48bc-869a-ab643f8dc5e8
+Dec 19 06:02:00.530 HYPERVISOR: exec_cmd: vm create R9 9 c3725 
+Dec 19 06:02:00.531 VM: VM R9 created.
+Dec 19 06:02:00.531 HYPERVISOR: exec_cmd: vm set_con_tcp_port R9 5009 
+Dec 19 06:02:00.532 HYPERVISOR: exec_cmd: c3725 get_mac_addr R9 
+Dec 19 06:02:00.532 HYPERVISOR: exec_cmd: vm set_disk0 R9 0 
+Dec 19 06:02:00.532 HYPERVISOR: exec_cmd: vm set_exec_area R9 64 
+Dec 19 06:02:00.532 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:02:00.533 HYPERVISOR: exec_cmd: vm set_idle_pc R9 0x614afe24 
+Dec 19 06:02:00.533 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Asus/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Dec 19 06:02:00.534 HYPERVISOR: exec_cmd: c3725 set_mac_addr R9 c209.4fac.0000 
+Dec 19 06:02:00.534 HYPERVISOR: exec_cmd: vm set_nvram R9 256 
+Dec 19 06:02:00.534 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:02:00.534 HYPERVISOR: exec_cmd: vm slot_add_binding R9 1 0 NM-16ESW 
+Dec 19 06:02:03.858 HYPERVISOR: exec_cmd: nio create_udp udp-a6109352-ffbf-4e48-baed-696b1fcfdb18 10064 127.0.0.1 10065 
+Dec 19 06:02:04.129 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 0 0 udp-a6109352-ffbf-4e48-baed-696b1fcfdb18 
+Dec 19 06:02:04.130 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:02:04.635 HYPERVISOR: exec_cmd: nio create_udp udp-99b15577-2db9-4901-8aca-90a7d6d27881 10088 127.0.0.1 10089 
+Dec 19 06:02:04.638 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 0 1 udp-99b15577-2db9-4901-8aca-90a7d6d27881 
+Dec 19 06:02:04.638 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:02:04.680 HYPERVISOR: exec_cmd: nio create_udp udp-e8c2370c-1014-4f0f-82f4-34bf57c934c4 10092 127.0.0.1 10093 
+Dec 19 06:02:04.683 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 1 0 udp-e8c2370c-1014-4f0f-82f4-34bf57c934c4 
+Dec 19 06:02:04.684 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:03:27.022 HYPERVISOR: exec_cmd: vm set_ghost_status R9 2 
+Dec 19 06:03:27.023 HYPERVISOR: exec_cmd: vm set_ghost_file R9 C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Dec 19 06:03:27.024 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:03:27.024 HYPERVISOR: exec_cmd: vm set_config R9 configs\i9_startup-config.cfg configs\i9_private-config.cfg 
+Dec 19 06:03:27.025 HYPERVISOR: exec_cmd: vm start R9 
+Dec 19 06:03:57.368 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:03:57.382 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:09:57.467 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:09:57.479 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:46:21.570 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:46:21.570 HYPERVISOR: exec_cmd: vm stop R9 
+Dec 19 06:46:21.735 VM: VM R9 shutdown.
+Dec 19 06:46:21.735 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:46:21.735 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:46:21.735 HYPERVISOR: exec_cmd: vm set_config R9 configs\i9_startup-config.cfg configs\i9_private-config.cfg 
+Dec 19 06:46:21.735 HYPERVISOR: exec_cmd: vm start R9 
+Dec 19 06:46:34.612 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:46:34.614 HYPERVISOR: exec_cmd: vm stop R9 
+Dec 19 06:46:34.697 VM: VM R9 shutdown.
+Dec 19 06:46:34.697 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:46:41.204 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:46:41.204 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:46:41.739 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 19 06:46:41.739 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 19 06:46:41.740 HYPERVISOR: exec_cmd: vm delete R9 
+Dec 19 06:46:41.740 VM: VM R9 destroyed.
+Dec 19 06:46:41.741 HYPERVISOR: exec_cmd: hypervisor stop 
+Dec 19 06:46:41.771 HYPERVISOR: Stopped.
+Dec 19 06:46:41.771 GENERAL: reset done.

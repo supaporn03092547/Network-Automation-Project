@@ -1,0 +1,53 @@
+Dec 19 06:01:58.855 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 19 06:01:58.855 HYPERVISOR: Started on IP = localhost, TCP port = 53575.
+Dec 19 06:01:59.361 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 19 06:01:59.362 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips 
+Dec 19 06:01:59.362 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips
+Dec 19 06:01:59.363 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\88be3e2e-9f36-426f-b0d8-74d2a3f99c6c 
+Dec 19 06:01:59.363 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\88be3e2e-9f36-426f-b0d8-74d2a3f99c6c
+Dec 19 06:01:59.363 HYPERVISOR: exec_cmd: vm create R7 7 c3725 
+Dec 19 06:01:59.364 VM: VM R7 created.
+Dec 19 06:01:59.365 HYPERVISOR: exec_cmd: vm set_con_tcp_port R7 5007 
+Dec 19 06:01:59.366 HYPERVISOR: exec_cmd: c3725 get_mac_addr R7 
+Dec 19 06:01:59.366 HYPERVISOR: exec_cmd: vm set_disk0 R7 0 
+Dec 19 06:01:59.366 HYPERVISOR: exec_cmd: vm set_exec_area R7 64 
+Dec 19 06:01:59.367 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:01:59.367 HYPERVISOR: exec_cmd: vm set_idle_pc R7 0x614afe24 
+Dec 19 06:01:59.368 HYPERVISOR: exec_cmd: vm set_ios R7 C:/Users/Asus/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Dec 19 06:01:59.368 HYPERVISOR: exec_cmd: c3725 set_mac_addr R7 c207.5b58.0000 
+Dec 19 06:01:59.369 HYPERVISOR: exec_cmd: vm set_nvram R7 256 
+Dec 19 06:02:03.186 HYPERVISOR: exec_cmd: nio create_udp udp-d45b9755-2578-4844-8531-1319fc696520 10052 127.0.0.1 10053 
+Dec 19 06:02:03.489 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R7 0 0 udp-d45b9755-2578-4844-8531-1319fc696520 
+Dec 19 06:02:03.489 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:02:04.580 HYPERVISOR: exec_cmd: nio create_udp udp-cf49b66c-f038-44bc-a21a-04d04a1e2af3 10082 127.0.0.1 10083 
+Dec 19 06:02:04.582 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R7 0 1 udp-cf49b66c-f038-44bc-a21a-04d04a1e2af3 
+Dec 19 06:02:04.582 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:03:27.368 HYPERVISOR: exec_cmd: vm set_ghost_status R7 2 
+Dec 19 06:03:27.369 HYPERVISOR: exec_cmd: vm set_ghost_file R7 C:\Users\Asus\GNS3\projects\ansible gns3 lab OSPF\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Dec 19 06:03:27.369 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:03:27.370 HYPERVISOR: exec_cmd: vm set_config R7 configs\i7_startup-config.cfg configs\i7_private-config.cfg 
+Dec 19 06:03:27.371 HYPERVISOR: exec_cmd: vm start R7 
+Dec 19 06:03:57.813 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:03:57.826 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:09:27.864 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:09:27.875 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:46:22.085 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:46:22.085 HYPERVISOR: exec_cmd: vm stop R7 
+Dec 19 06:46:22.224 VM: VM R7 shutdown.
+Dec 19 06:46:22.226 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:46:22.229 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:46:22.229 HYPERVISOR: exec_cmd: vm set_config R7 configs\i7_startup-config.cfg configs\i7_private-config.cfg 
+Dec 19 06:46:22.229 HYPERVISOR: exec_cmd: vm start R7 
+Dec 19 06:46:34.778 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:46:34.778 HYPERVISOR: exec_cmd: vm stop R7 
+Dec 19 06:46:34.856 VM: VM R7 shutdown.
+Dec 19 06:46:34.888 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:46:41.190 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:46:41.190 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:46:41.608 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 19 06:46:41.608 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 19 06:46:41.610 HYPERVISOR: exec_cmd: vm delete R7 
+Dec 19 06:46:41.610 VM: VM R7 destroyed.
+Dec 19 06:46:41.614 HYPERVISOR: exec_cmd: hypervisor stop 
+Dec 19 06:46:42.096 HYPERVISOR: Stopped.
+Dec 19 06:46:42.096 GENERAL: reset done.

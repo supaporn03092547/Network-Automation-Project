@@ -1,0 +1,51 @@
+Dec 09 16:21:03.549 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 09 16:21:03.549 HYPERVISOR: Started on IP = localhost, TCP port = 61596.
+Dec 09 16:21:04.058 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 09 16:21:04.058 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab\project-files\dynamips 
+Dec 09 16:21:04.058 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab\project-files\dynamips
+Dec 09 16:21:04.059 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Asus\GNS3\projects\ansible gns3 lab\project-files\dynamips\26218432-6f5a-4319-9c0c-f3a55b23c22b 
+Dec 09 16:21:04.060 GENERAL: working_dir=C:\Users\Asus\GNS3\projects\ansible gns3 lab\project-files\dynamips\26218432-6f5a-4319-9c0c-f3a55b23c22b
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm create R2 2 c3725 
+Dec 09 16:21:04.060 VM: VM R2 created.
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: c3725 get_mac_addr R2 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x614afe24 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/Asus/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: c3725 set_mac_addr R2 c202.3d8c.0000 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:21:04.060 HYPERVISOR: exec_cmd: vm slot_add_binding R2 1 0 NM-16ESW 
+Dec 09 16:21:06.039 HYPERVISOR: exec_cmd: nio create_udp udp-6c824616-b1c4-43d1-be35-76444448be26 10016 127.0.0.1 10017 
+Dec 09 16:21:06.309 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-6c824616-b1c4-43d1-be35-76444448be26 
+Dec 09 16:21:06.310 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:21:06.662 HYPERVISOR: exec_cmd: nio create_udp udp-7306f2f1-ba32-46c6-94e5-4e77ebd37f4d 10028 127.0.0.1 10029 
+Dec 09 16:21:06.664 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-7306f2f1-ba32-46c6-94e5-4e77ebd37f4d 
+Dec 09 16:21:06.664 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:21:06.690 HYPERVISOR: exec_cmd: nio create_udp udp-e91fcad5-f8f2-4bf6-bc8a-30f080354f79 10032 127.0.0.1 10033 
+Dec 09 16:21:06.693 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 1 0 udp-e91fcad5-f8f2-4bf6-bc8a-30f080354f79 
+Dec 09 16:21:06.693 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:23:24.330 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Dec 09 16:23:24.331 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\Asus\GNS3\projects\ansible gns3 lab\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Dec 09 16:23:24.331 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 16:23:24.332 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg configs\i2_private-config.cfg 
+Dec 09 16:23:24.332 HYPERVISOR: exec_cmd: vm start R2 
+Dec 09 16:23:54.630 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 16:23:54.647 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 16:52:55.545 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 16:52:55.557 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 18:49:48.669 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 18:49:48.670 HYPERVISOR: exec_cmd: vm stop R2 
+Dec 09 18:49:48.832 VM: VM R2 shutdown.
+Dec 09 18:49:48.847 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 18:49:51.751 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 18:49:51.752 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 18:49:52.168 HYPERVISOR: exec_cmd: vm get_status R2 
+Dec 09 18:49:52.168 HYPERVISOR: exec_cmd: vm extract_config R2 
+Dec 09 18:49:52.170 HYPERVISOR: exec_cmd: vm delete R2 
+Dec 09 18:49:52.170 VM: VM R2 destroyed.
+Dec 09 18:49:52.171 HYPERVISOR: exec_cmd: hypervisor stop 
+Dec 09 18:49:52.531 HYPERVISOR: Stopped.
+Dec 09 18:49:52.531 GENERAL: reset done.
